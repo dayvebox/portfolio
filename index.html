@@ -29,7 +29,9 @@ section h2:after{content:"";display:block;width:48px;height:4px;background:var(-
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
 .carte{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
 .visuel{aspect-ratio:4/3;background:var(--pale);display:flex;align-items:center;justify-content:center;text-align:center}
-.visuel img,.visuel iframe{width:100%;height:100%;border:0;object-fit:contain}
+.visuel{position:relative;overflow:hidden}
+.visuel img,.visuel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.visuel.logo{background:#000}.visuel.logo img{object-fit:contain;padding:24px}
 .visuel span{font:700 24px 'Source Serif 4',serif;color:var(--teal);padding:20px}
 .texte{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .texte h3{font-size:20px}.meta{color:var(--brick);font-weight:600;font-size:15px}
@@ -85,8 +87,8 @@ function lecteur(type,id){
   return 'https://w.soundcloud.com/player/?visual=true&url='+encodeURIComponent(id);
 }
 function carte(p){
-  const v=el('div',{className:'visuel'});
-  if(p.img){const i=el('img',{alt:p.titre,loading:'lazy'});secours(i,p.wix);i.src=p.img;v.append(i)}
+  const v=el('div',{className:p.logo?'visuel logo':'visuel'});
+  if(p.img){const i=el('img',{alt:p.titre,loading:'lazy'});secours(i,p.wix);i.src=p.img;if(p.pos)i.style.objectPosition=p.pos;v.append(i)}
   else v.append(el('span',{},p.titre));
   const actions=el('div',{className:'actions'});
   for(const [type,id,label] of p.media){

@@ -104,6 +104,23 @@ const PROJETS = [
  },
  {
   "cat": "plateau",
+  "id": "lemuria",
+  "titre": "Dossiers Criminels : tempête sur le Lémuria Eden",
+  "meta": "Indépendant pour Platonia Games · 2026",
+  "role": "Game design, écriture, prototypage",
+  "desc": "Cap sur les Seychelles : au Lémuria Eden, photos, articles et rapports sont à recouper pour résoudre l'affaire, en solo ou en équipe. Huitième enquête de la collection, et la plus difficile à ce jour.",
+  "liens": [
+   [
+    "En savoir plus",
+    "https://shop.asmodee.fr/dossiers-criminels-5-temp%C3%AAte-sur-le-l%C3%A9muria-eden-pltdoscri08fr"
+   ]
+  ],
+  "media": [],
+  "img": "images/lemuria.png",
+  "wix": "https://shop.asmodee.fr/product/image/medium/pltdoscri08fr_dossiers-criminels-8_box3d_left.png"
+ },
+ {
+  "cat": "plateau",
   "id": "game-of-quiz",
   "titre": "Game of Quiz",
   "meta": "Game of Room · 2023-2025",
@@ -116,8 +133,9 @@ const PROJETS = [
    ]
   ],
   "media": [],
-  "img": "images/game-of-quiz.jpg",
-  "wix": "https://static.wixstatic.com/media/96f864_ab28831934d544328262a376e3bfba13~mv2.jpg/v1/fit/w_900,h_900,q_85/96f864_ab28831934d544328262a376e3bfba13~mv2.jpg"
+  "img": "images/game-of-quiz-logo.png",
+  "wix": "https://www.gameofquiz.fr/wp-content/uploads/2022/11/logo-header-1.png",
+  "logo": true
  },
  {
   "cat": "plateau",
@@ -425,7 +443,9 @@ const PROJETS = [
     "https://jeuvideo.afjv.com/news/693_galamon.htm"
    ]
   ],
-  "media": []
+  "media": [],
+  "img": "images/galamon-hospital.jpg",
+  "wix": "images/galamon-hospital.jpg"
  },
  {
   "cat": "video",
@@ -435,7 +455,9 @@ const PROJETS = [
   "role": "",
   "desc": "Projet de fin d'études mené sur un an avec SoftKinetic : jouer des rôles sur une scène de théâtre virtuelle grâce à un contrôleur par mouvements, avec trois scènes de registres différents.",
   "liens": [],
-  "media": []
+  "media": [],
+  "img": "images/en-scene.jpg",
+  "wix": "images/en-scene.jpg"
  },
  {
   "cat": "jam",
@@ -582,7 +604,10 @@ const PROJETS = [
     "kLjCLWXggwg",
     "Écouter la bande originale"
    ]
-  ]
+  ],
+  "img": "images/splasher.jpg",
+  "wix": "images/splasher.jpg",
+  "pos": "center 65%"
  },
  {
   "cat": "son",
@@ -603,7 +628,9 @@ const PROJETS = [
     "https://soundcloud.com/dayvebox",
     "Écouter"
    ]
-  ]
+  ],
+  "img": "images/dayve-box-zone.png",
+  "wix": "images/dayve-box-zone.png"
  },
  {
   "cat": "son",
@@ -624,7 +651,9 @@ const PROJETS = [
     "https://soundcloud.com/badabingstudio/sets/the-bing-sessions-vol-1",
     "Écouter"
    ]
-  ]
+  ],
+  "img": "images/badabing.jpg",
+  "wix": "images/badabing.jpg"
  },
  {
   "cat": "son",
@@ -656,7 +685,10 @@ const PROJETS = [
     "https://store.steampowered.com/app/384310/Dead_In_Bermuda/"
    ]
   ],
-  "media": []
+  "media": [],
+  "img": "images/dead-in-bermuda.jpg",
+  "wix": "images/dead-in-bermuda.jpg",
+  "pos": "center 35%"
  },
  {
   "cat": "son",
@@ -672,6 +704,8 @@ const PROJETS = [
     "153343024",
     "Voir le film"
    ]
-  ]
+  ],
+  "img": "images/in-vitro.jpg",
+  "wix": "images/in-vitro.jpg"
  }
 ];
