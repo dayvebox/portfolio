@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Boitier, créateur et animateur de jeux</title>
+<meta name="description" content="Portfolio de David Boitier : escape games, serious games, jeux de société, jeux vidéo, musique et son.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--teal:#12525E;--brick:#B0452F;--gold:#E8B04B;--pale:#EDF5F4;--line:#C5D8D7;--ink:#1D2530}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;font:17px/1.55 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.2;margin:0}
+a{color:var(--teal)}a:hover{color:var(--brick)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+.top strong{font-family:'Source Serif 4',serif;font-size:20px;color:var(--teal)}
+.top nav{display:flex;gap:18px}.top nav a{text-decoration:none;font-weight:600}
+header.hero{background:var(--teal);color:#fff;border-bottom:6px solid var(--brick)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center;padding-top:48px;padding-bottom:48px}
+.hero h1{font-size:clamp(32px,5vw,52px)}
+.hero .sous{color:#F6D28C;font-weight:600;font-size:21px;margin:10px 0}
+.hero img{width:100%;border:4px solid var(--gold)}
+.btn{display:inline-block;font:600 16px 'Source Sans 3',sans-serif;border:2px solid var(--teal);background:#fff;color:var(--teal);border-radius:6px;padding:8px 16px;cursor:pointer;text-decoration:none}
+.hero .btn{border-color:var(--gold);background:var(--gold);color:var(--ink)}
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:28px;padding-bottom:8px}
+.chiffres div{border-top:3px solid var(--gold);padding-top:8px}.chiffres b{display:block;font:700 30px 'Source Serif 4',serif;color:var(--teal)}
+section{padding:36px 0}
+section h2{font-size:30px;color:var(--teal)}
+section h2:after{content:"";display:block;width:48px;height:4px;background:var(--gold);margin:8px 0 18px}
+.filtres{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.filtres button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.filtres input{font:inherit;padding:8px 12px;border:2px solid var(--line);border-radius:6px;min-width:0;flex:1 1 180px}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.carte{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.visuel{aspect-ratio:4/3;background:var(--pale);display:flex;align-items:center;justify-content:center;text-align:center}
+.visuel img,.visuel iframe{width:100%;height:100%;border:0;object-fit:contain}
+.visuel span{font:700 24px 'Source Serif 4',serif;color:var(--teal);padding:20px}
+.texte{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.texte h3{font-size:20px}.meta{color:var(--brick);font-weight:600;font-size:15px}
+.role{background:var(--pale);align-self:flex-start;border-radius:20px;padding:2px 10px;font-size:14px}
+.texte p{margin:0;font-size:16px}
+.actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.contact{background:var(--pale)}
+footer{padding:20px 0;font-size:15px}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><strong>David Boitier</strong><nav><a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav></div></div>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Créateur et animateur de jeux</h1>
+    <div class="sous">Game design, médiation par le jeu, musique et son</div>
+    <p>Depuis 2011, je conçois des jeux qui donnent envie de comprendre, de chercher ensemble et de s'amuser : escape games, serious games, enquêtes, quiz et jeux vidéo.</p>
+    <p><a class="btn" href="#projets">Voir les projets</a></p>
+  </div>
+  <img id="banniere" src="images/banniere.jpg" alt="Bannière du portfolio de David Boitier">
+</div></header>
+<div class="wrap chiffres">
+  <div><b>300+</b>quiz animés</div><div><b>1 500+</b>parties d'escape game encadrées</div><div><b>8 000+</b>questions rédigées</div><div><b>2011</b>game designer depuis</div>
+</div>
+<main>
+<section id="projets"><div class="wrap">
+  <h2>Projets</h2>
+  <div class="filtres" id="filtres"><input type="search" id="recherche" placeholder="Rechercher un projet" aria-label="Rechercher un projet"></div>
+  <p id="compte" aria-live="polite"></p>
+  <div class="grille" id="grille"></div>
+</div></section>
+<section id="apropos"><div class="wrap">
+  <h2>À propos</h2>
+  <p>Formé au game design et au management à Supinfogame Rubika, j'ai travaillé en studio, en salle d'escape game et en indépendant. J'anime aujourd'hui des quiz avec Game of Quiz. La musique, le son et la curiosité pour tous les sujets nourrissent mes créations.</p>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Un projet, une animation, une question ?</p>
+  <p><a href="mailto:david.boitier@gmail.com">david.boitier@gmail.com</a><br>
+  <a href="https://linkedin.com/in/david-boitier/" target="_blank" rel="noopener">linkedin.com/in/david-boitier</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">© David Boitier</div></footer>
+<script src="projets.js"></script>
+<script>
+const CATS={tous:'Tout',serious:'Serious games',escape:'Escape games',plateau:'Quiz et jeux de société',video:'Jeux vidéo',jam:'Game jams',son:'Musique et son'};
+let cat='tous';
+const el=(t,a={},...c)=>{const e=document.createElement(t);Object.assign(e,a);e.append(...c);return e};
+function secours(img,url){img.onerror=()=>{img.onerror=null;img.src=url}}
+const b=document.getElementById('banniere');
+const bw='https://static.wixstatic.com/media/96f864_6d0d89c6ef564bb6a1eed1e22a7e4ca9~mv2.jpg';
+secours(b,bw); if(b.complete&&!b.naturalWidth)b.src=bw;
+function lecteur(type,id){
+  if(type==='youtube')return 'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';
+  if(type==='vimeo')return 'https://player.vimeo.com/video/'+id+'?autoplay=1';
+  return 'https://w.soundcloud.com/player/?visual=true&url='+encodeURIComponent(id);
+}
+function carte(p){
+  const v=el('div',{className:'visuel'});
+  if(p.img){const i=el('img',{alt:p.titre,loading:'lazy'});secours(i,p.wix);i.src=p.img;v.append(i)}
+  else v.append(el('span',{},p.titre));
+  const actions=el('div',{className:'actions'});
+  for(const [type,id,label] of p.media){
+    const btn=el('button',{className:'btn',type:'button'},label);
+    btn.onclick=()=>{v.replaceChildren(el('iframe',{src:lecteur(type,id),title:p.titre,allow:'autoplay; fullscreen',referrerPolicy:'strict-origin-when-cross-origin'}));btn.remove()};
+    actions.append(btn);
+  }
+  for(const [label,url] of p.liens)actions.append(el('a',{href:url,target:'_blank',rel:'noopener'},label));
+  const t=el('div',{className:'texte'},el('h3',{},p.titre),el('div',{className:'meta'},p.meta));
+  if(p.role)t.append(el('div',{className:'role'},p.role));
+  t.append(el('p',{},p.desc),actions);
+  return el('article',{className:'carte'},v,t);
+}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const cartes=PROJETS.map(p=>({p,e:carte(p),t:norm([p.titre,p.meta,p.role,p.desc,CATS[p.cat]].join(' '))}));
+const ordre=Object.keys(CATS);
+cartes.sort((a,b)=>ordre.indexOf(a.p.cat)-ordre.indexOf(b.p.cat));
+document.getElementById('grille').append(...cartes.map(c=>c.e));
+function filtrer(){
+  const q=norm(document.getElementById('recherche').value.trim());let n=0;
+  for(const c of cartes){const ok=(cat==='tous'||c.p.cat===cat)&&c.t.includes(q);c.e.style.display=ok?'':'none';n+=ok}
+  document.getElementById('compte').textContent=n?n+' projet'+(n>1?'s':''):'Aucun projet ne correspond à cette recherche.';
+}
+const zone=document.getElementById('filtres'),champ=document.getElementById('recherche');
+for(const [k,label] of Object.entries(CATS)){
+  const btn=el('button',{className:'btn',type:'button'},label);
+  btn.setAttribute('aria-pressed',k===cat);
+  btn.onclick=()=>{cat=k;zone.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===btn));filtrer()};
+  zone.insertBefore(btn,champ);
+}
+champ.oninput=filtrer;filtrer();
+</script>
+</body>
+</html>
