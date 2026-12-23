@@ -123,7 +123,7 @@ const PROJETS = [
   "cat": "plateau",
   "id": "game-of-quiz",
   "titre": "Game of Quiz",
-  "meta": "Game of Room · 2023-2025",
+  "meta": "Game of Room, indépendant · 2022-aujourd'hui",
   "role": "Game design, rédaction, animation",
   "desc": "Chaque équipe reçoit un boîtier connecté très simple pour buzzer et répondre, tandis qu'un animateur pose les questions comme sur un plateau télé. Plus de 8 000 questions rédigées et des animations en entreprises et dans les bars.",
   "liens": [
@@ -460,7 +460,7 @@ const PROJETS = [
   "wix": "images/en-scene.jpg"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "distress-call",
   "titre": "Distress Call",
   "meta": "Cowboy's 100$ Game Jam · 2021",
@@ -477,7 +477,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_6d654862d24549598130b39ff33378a7~mv2.png/v1/fit/w_900,h_900,q_85/96f864_6d654862d24549598130b39ff33378a7~mv2.png"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "sad-shapes",
   "titre": "Sad Shapes Need Love",
   "meta": "Mouse Mouse Mouse Jam · 2021",
@@ -494,7 +494,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_a5c3009e7edd471ab2133eb62534bed9~mv2.png/v1/fit/w_900,h_900,q_85/96f864_a5c3009e7edd471ab2133eb62534bed9~mv2.png"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "tv-family",
   "titre": "TV Family",
   "meta": "Lynch Jam · 2016",
@@ -506,7 +506,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_23e9d2dc603b40cc8f9ff20e28f2fddb~mv2_d_2592_1936_s_2.jpg/v1/fit/w_900,h_900,q_85/96f864_23e9d2dc603b40cc8f9ff20e28f2fddb~mv2_d_2592_1936_s_2.jpg"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "star-drawer",
   "titre": "Star Drawer",
   "meta": "Mystic Western Jam · 2016",
@@ -518,7 +518,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_25cfd56d510242e6b745a27cc8cd8e13~mv2.png/v1/fit/w_900,h_900,q_85/96f864_25cfd56d510242e6b745a27cc8cd8e13~mv2.png"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "the-shrine",
   "titre": "The Shrine",
   "meta": "Global Game Jam · 2016",
@@ -535,7 +535,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_b86a925977054f16a3f60fbf6dfd202d~mv2.png/v1/fit/w_900,h_900,q_85/96f864_b86a925977054f16a3f60fbf6dfd202d~mv2.png"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "mister-johnson",
   "titre": "The Death of Mister Johnson",
   "meta": "Ludum Dare 32 · 2015",
@@ -552,7 +552,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_9441da509aca4996a71299cd16e2aab6~mv2.jpg/v1/fit/w_900,h_900,q_85/96f864_9441da509aca4996a71299cd16e2aab6~mv2.jpg"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "side-b",
   "titre": "Side B",
   "meta": "Mini Ludum Dare 58 · 2015",
@@ -569,7 +569,7 @@ const PROJETS = [
   "wix": "https://static.wixstatic.com/media/96f864_67a0d97ab64d410f9657f8c3348dbd63~mv2.png/v1/fit/w_900,h_900,q_85/96f864_67a0d97ab64d410f9657f8c3348dbd63~mv2.png"
  },
  {
-  "cat": "jam",
+  "cat": "video",
   "id": "ma-flamingo",
   "titre": "The Incredible Pies of Ma Flamingo",
   "meta": "Indie Speedrun · 2013",
