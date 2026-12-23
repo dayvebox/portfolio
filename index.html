@@ -9,31 +9,23 @@
 <style>
 :root{--teal:#12525E;--brick:#B0452F;--gold:#E8B04B;--pale:#EDF5F4;--line:#C5D8D7;--ink:#1D2530}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:130px}
 body{margin:0;font:17px/1.55 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff}
 h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.2;margin:0}
 a{color:var(--teal)}a:hover{color:var(--brick)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
-.top strong{font-family:'Source Serif 4',serif;font-size:20px;color:var(--teal)}
-.top nav{display:flex;gap:18px}.top nav a{text-decoration:none;font-weight:600}
 header.hero{background:var(--teal);color:#fff;border-bottom:6px solid var(--brick)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center;padding-top:48px;padding-bottom:48px}
 .hero h1{font-size:clamp(32px,5vw,52px)}
-.hero .sous{color:#F6D28C;font-weight:600;font-size:21px;margin:10px 0}
+.hero .coord a{color:#fff;font-weight:600;overflow-wrap:anywhere}.hero .coord a:hover{color:#F6D28C}
+.hero h1 span{display:block;font-size:.6em;margin-top:6px}.hero h1 br{display:none}
 .hero img{width:100%;border:4px solid var(--gold)}
 .btn{display:inline-block;font:600 16px 'Source Sans 3',sans-serif;border:2px solid var(--teal);background:#fff;color:var(--teal);border-radius:6px;padding:8px 16px;cursor:pointer;text-decoration:none}
-.hero .btn{border-color:var(--gold);background:var(--gold);color:var(--ink)}
-.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:28px;padding-bottom:8px}
-.chiffres div{border-top:3px solid var(--gold);padding-top:8px}.chiffres b{display:block;font:700 30px 'Source Serif 4',serif;color:var(--teal)}
 section{padding:36px 0}
 section h2{font-size:30px;color:var(--teal)}
 section h2:after{content:"";display:block;width:48px;height:4px;background:var(--gold);margin:8px 0 18px}
 .filtres{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
 .filtres button[aria-pressed="true"]{background:var(--teal);color:#fff}
-.filtres input{font:inherit;padding:8px 12px;border:2px solid var(--line);border-radius:6px;min-width:0;flex:1 1 180px}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
 .carte{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
 .visuel{aspect-ratio:4/3;background:var(--pale);display:flex;align-items:center;justify-content:center;text-align:center}
@@ -47,27 +39,22 @@ section h2:after{content:"";display:block;width:48px;height:4px;background:var(-
 .contact{background:var(--pale)}
 footer{padding:20px 0;font-size:15px}
 @media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><strong>David Boitier</strong><nav><a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav></div></div>
 <header class="hero"><div class="wrap">
   <div>
-    <h1>Créateur et animateur de jeux</h1>
-    <div class="sous">Game design, médiation par le jeu, musique et son</div>
+    <h1>David Boitier<br><span>créateur et animateur de jeux</span></h1>
     <p>Depuis 2011, je conçois des jeux qui donnent envie de comprendre, de chercher ensemble et de s'amuser : escape games, serious games, enquêtes, quiz et jeux vidéo.</p>
-    <p><a class="btn" href="#projets">Voir les projets</a></p>
+    <p class="coord"><a href="mailto:david.boitier@gmail.com">david.boitier@gmail.com</a><br>
+    <a href="https://linkedin.com/in/david-boitier/" target="_blank" rel="noopener">linkedin.com/in/david-boitier</a></p>
   </div>
   <img id="banniere" src="images/banniere.jpg" alt="Bannière du portfolio de David Boitier">
 </div></header>
-<div class="wrap chiffres">
-  <div><b>300+</b>quiz animés</div><div><b>1 500+</b>parties d'escape game encadrées</div><div><b>8 000+</b>questions rédigées</div><div><b>2011</b>game designer depuis</div>
-</div>
 <main>
 <section id="projets"><div class="wrap">
   <h2>Projets</h2>
-  <div class="filtres" id="filtres"><input type="search" id="recherche" placeholder="Rechercher un projet" aria-label="Rechercher un projet"></div>
+  <div class="filtres" id="filtres"></div>
   <p id="compte" aria-live="polite"></p>
   <div class="grille" id="grille"></div>
 </div></section>
@@ -113,24 +100,24 @@ function carte(p){
   t.append(el('p',{},p.desc),actions);
   return el('article',{className:'carte'},v,t);
 }
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const cartes=PROJETS.map(p=>({p,e:carte(p),t:norm([p.titre,p.meta,p.role,p.desc,CATS[p.cat]].join(' '))}));
-const ordre=Object.keys(CATS);
-cartes.sort((a,b)=>ordre.indexOf(a.p.cat)-ordre.indexOf(b.p.cat));
+const cartes=PROJETS.map(p=>({p,e:carte(p)}));
+// Du plus récent au plus ancien, d'après la dernière année indiquée dans « meta ».
+const annee=p=>Math.max(...p.meta.match(/(19|20)\d\d/g).map(Number));
+cartes.sort((a,b)=>annee(b.p)-annee(a.p));
 document.getElementById('grille').append(...cartes.map(c=>c.e));
 function filtrer(){
-  const q=norm(document.getElementById('recherche').value.trim());let n=0;
-  for(const c of cartes){const ok=(cat==='tous'||c.p.cat===cat)&&c.t.includes(q);c.e.style.display=ok?'':'none';n+=ok}
-  document.getElementById('compte').textContent=n?n+' projet'+(n>1?'s':''):'Aucun projet ne correspond à cette recherche.';
+  let n=0;
+  for(const c of cartes){const ok=cat==='tous'||c.p.cat===cat;c.e.style.display=ok?'':'none';n+=ok}
+  document.getElementById('compte').textContent=n+' projet'+(n>1?'s':'');
 }
-const zone=document.getElementById('filtres'),champ=document.getElementById('recherche');
+const zone=document.getElementById('filtres');
 for(const [k,label] of Object.entries(CATS)){
   const btn=el('button',{className:'btn',type:'button'},label);
   btn.setAttribute('aria-pressed',k===cat);
   btn.onclick=()=>{cat=k;zone.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===btn));filtrer()};
-  zone.insertBefore(btn,champ);
+  zone.append(btn);
 }
-champ.oninput=filtrer;filtrer();
+filtrer();
 </script>
 </body>
 </html>

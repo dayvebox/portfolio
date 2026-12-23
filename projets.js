@@ -434,12 +434,7 @@ const PROJETS = [
   "meta": "Supinfogame · 2011",
   "role": "",
   "desc": "Projet de fin d'études mené sur un an avec SoftKinetic : jouer des rôles sur une scène de théâtre virtuelle grâce à un contrôleur par mouvements, avec trois scènes de registres différents.",
-  "liens": [
-   [
-    "En savoir plus",
-    "https://allworlddance.com/2011/07/16/en-scene-game/"
-   ]
-  ],
+  "liens": [],
   "media": []
  },
  {
